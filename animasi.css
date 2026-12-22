@@ -1,0 +1,114 @@
+.daksa-bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(45px);
+  z-index: 1;
+  opacity: 0.65;
+  pointer-events: none;
+  animation: melayangLembut 9s infinite alternate ease-in-out;
+}
+
+.orb-1 {
+  width: 240px;
+  height: 240px;
+  background: #fda4af;
+  top: -40px;
+  left: -40px;
+}
+
+.orb-2 {
+  width: 260px;
+  height: 260px;
+  background: #93c5fd;
+  bottom: -50px;
+  right: -40px;
+  animation-delay: 2.5s;
+}
+
+@keyframes melayangLembut {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(35px, 25px) scale(1.12);
+  }
+}
+
+.daksa-box {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.daksa-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.input-group input {
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.btn-copy {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.btn-copy:hover {
+  background: #1d4ed8;
+  transform: scale(1.04);
+}
+
+.btn-copy:active {
+  transform: scale(0.95);
+}
+
+.btn-copy.copied {
+  background: #16a34a;
+}
+
+.btn-wa-submit {
+  width: 100%;
+  padding: 15px 20px;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(22, 163, 74, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  animation: denyutHalus 2.8s infinite;
+}
+
+.btn-wa-submit:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow: 0 10px 24px rgba(22, 163, 74, 0.4);
+}
+
+.btn-wa-submit:active {
+  transform: scale(0.97);
+}
+
+@keyframes denyutHalus {
+  0%, 100% {
+    box-shadow: 0 6px 18px rgba(22, 163, 74, 0.3);
+  }
+  50% {
+    box-shadow: 0 6px 26px rgba(22, 163, 74, 0.55);
+  }
+}
